@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hola, soy Ximena Zeballos 👋
 
-<!--
-**xzeballosvasquez/xzeballosvasquez** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Ingeniera Informática con Maestría en Ingeniería Eléctrica (PUCRS, Brasil).
+Más de 15 años construyendo sistemas con C#, .NET y SQL Server — desde la
+digitalización de una aduana hasta visión computacional en Brasil.
 
-Here are some ideas to get you started:
+📊 Hoy estoy enfocada en **análisis de datos**: SQL avanzado, Power BI y Excel.
+🌱 Aprendiendo: Power BI, SQL avanzado y desarrollo full stack moderno.
+🔭 Proyecto actual: Plataforma web de reconocimiento de activos fijos.
+🎓 Docente universitaria de programación y tecnologías web.
+🌎 Español nativo · Portugués avanzado · Inglés en camino a B2.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📫 Contacto: ximena.zeballos.vasquez@gmail.com
+🔗 Portafolio: https://portafolioximenazeballos.netlify.app/
+💼 LinkedIn: linkedin.com/in/ximena-mariel-zeballos-vasquez-4842263b3
